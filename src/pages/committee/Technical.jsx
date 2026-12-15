@@ -2,21 +2,33 @@ import React from 'react';
 import { User } from 'lucide-react';
 
 export default function Technical() {
-  // Only the green highlighted members are included, alphabetized.
+  
   const tpcMembers = [
+    { name: "Akshaya Kumar Pati", affiliation: "KIIT University, Bhubaneswar", image: "/akshaya.jpeg" },
     { name: "Amitava Halder", affiliation: "SurTech, JIS Group", image: "/Amitava Halder.jfif.jpeg" },
     { name: "Amitkumar V. Jha", affiliation: "KIIT University, Bhubaneswar", image: "/amitkumar.webp" },
     { name: "Anagha Bhattacharya", affiliation: "NIT Mizoram", image: "/anagha.jpeg" },
+    { name: "Anirban Dasgupta", affiliation: "IIT Guwahati", image: "/anirband.jpeg" },
     { name: "Anirudh Nath", affiliation: "IIEST Shibpur", image: "/anirudh.jpeg" },
+    { name: "Arnab Nandi", affiliation: "NIT Silchar", image: "/arnab.jpeg" },
+    { name: "Asim Naskar", affiliation: "NIT Rourkela", image: "/asim.jpeg" },
+    { name: "Banani Basu", affiliation: "NIT Silchar", image: "/banani.jpeg" },
+    { name: "Biman Kumar Saha Roy", affiliation: "NIT Durgapur", image: "/biman.jpg" },
+    { name: "Binoy Kumar Karmakar", affiliation: "Calcutta University", image: "/binoy.jpeg" },
     { name: "Chandan Kumar", affiliation: "STCT, Pune", image: "/ChandanPic.jpg(1).jpeg" },
     { name: "Debbrota Paul Chowdhury", affiliation: "NIT Silchar", image: "/debbrota.jpg.jpeg" },
     { name: "Korra Balu", affiliation: "NIT Calicut", image: "/korra.png" },
     { name: "Manika Saha", affiliation: "NIT Durgapur", image: "/manika.jpg.jpeg" },
     { name: "Mayank Kumar", affiliation: "DTU, Delhi", image: "/mayank.jpg.jpeg" },
+    { name: "Munmun Khanra", affiliation: "NIT Silchar", image: "/munmun.jpeg" },
     { name: "Nasirul Haque", affiliation: "NIT Calicut", image: "/nasirul.png" },
+    { name: "Nirban Chakraborty", affiliation: "IEM Kolkata", image: "/nirban.jpeg" },
+    { name: "Parveen Malik", affiliation: "NIT Kurukshetra", image: "/parveen.jpeg" },
     { name: "R. Murugan", affiliation: "NIT Puducherry", image: "/R murugan.jfif.jpeg" },
+    { name: "Ram Krishan", affiliation: "NIT Warangal", image: "/ram.jpeg" },
     { name: "Saibal Ghosh", affiliation: "ISI Kolkata", image: "/saibal ghosh.jfif.jpeg" },
     { name: "Sanjib Ganguly", affiliation: "IIT Guwahati", image: "/sanjib.JPG" },
+    { name: "Saptarshi Chatterjee", affiliation: "NIT Rourkela", image: "/saptarshi.jpeg" },
     { name: "Sayanjit Singha Roy", affiliation: "IIT Kanpur", image: "/sayanjit sinha roy.jfif.jpeg" },
     { name: "Sayanti Chaudhuri", affiliation: "Adamas University, Kolkata", image: "/sayanti choudhary.jfif.jpeg" },
     { name: "Soumya Chatterjee", affiliation: "NIT Durgapur", image: "/soumya chatterjee.jpg.jpeg" },
@@ -25,7 +37,8 @@ export default function Technical() {
     { name: "Sudipta Chakraborty", affiliation: "NIT Silchar", image: "/sudipta.jfif.jpeg" },
     { name: "Sumit K Chattopadhyay", affiliation: "IIT Delhi", image: "/sumit_k.jpg.jpeg" },
     { name: "Supratim Gupta", affiliation: "NIT Rourkela", image: "/supratim.jpg.jpeg" },
-    { name: "Tripti Goel", affiliation: "NIT Silchar", image: "/Tripti_Goel.jpg.jpeg" }
+    { name: "Tripti Goel", affiliation: "NIT Silchar", image: "/Tripti_Goel.jpg.jpeg" },
+    { name: "Vipin Chandra Pal", affiliation: "NIT Silchar", image: "/vipin.jpg" }
   ];
 
   return (

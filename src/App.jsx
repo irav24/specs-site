@@ -5,7 +5,8 @@ import MainLayout from "./components/layout/MainLayout";
 import Home from "./pages/Home";
 import Papers from "./pages/authors/Papers";
 import ImportantDates from "./pages/authors/ImportantDates";
-import PaperSubmission from "./pages/authors/paper-submission"; // <-- Imported new component
+import PaperSubmission from "./pages/authors/paper-submission";
+import SpecialSession from "./pages/authors/specialsession";
 import Registration from "./pages/Registration";
 import Organising from './pages/committee/Organising';
 import Advisory from './pages/committee/Advisory';
@@ -48,18 +49,19 @@ export default function App() {
           {/* Authors Section Routes */}
           <Route path="authors/important-dates" element={<ImportantDates />} />
           <Route path="authors/call-for-papers" element={<Papers />} />
-          <Route path="authors/paper-submission" element={<PaperSubmission />} /> {/* <-- Replaced placeholder */}
+          <Route path="authors/paper-submission" element={<PaperSubmission />} />
+          <Route path="authors/special-sessions" element={<SpecialSession />} />
           
           <Route path="registration" element={<Registration />} />
           
           {/* Committee Routes */}
-          <Route path="/committee/organising" element={<Organising />} />
-          <Route path="/committee/advisory" element={<Advisory />} />
-          <Route path="/committee/technical" element={<Technical />} />
+          <Route path="committee/organising" element={<Organising />} />
+          <Route path="committee/advisory" element={<Advisory />} />
+          <Route path="committee/technical" element={<Technical />} />
 
           {/* Sponsors Section Routes */}
-          <Route path="/sponsors/our-sponsors" element={<OurSponsors />} />
-          <Route path="/sponsors/details" element={<SponsorshipDetails />} />
+          <Route path="sponsors/our-sponsors" element={<OurSponsors />} />
+          <Route path="sponsors/details" element={<SponsorshipDetails />} />
 
           <Route path="contact" element={<Contact />} />
           

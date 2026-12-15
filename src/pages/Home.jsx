@@ -49,11 +49,7 @@ export default function Home() {
         {/* 3. The Hero Content */}
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/20 backdrop-blur-md mb-8 text-white text-xs font-mono font-bold uppercase tracking-widest">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#7ed957] animate-pulse"></span>
-            May 24 – 26, 2027 • NIT Silchar, India
-          </div>
-          
+         
           
           {/* The "Pow" Headline (White text with Lime Green Highlight) */}
           <h1 className="font-serif text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-[1.1] mb-8 drop-shadow-lg">
@@ -70,6 +66,10 @@ export default function Home() {
              National Institute of Technology  <br />
              Silchar, Assam, India
           </p>
+           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/20 mb-8 text-white text-xs font-mono font-bold uppercase tracking-widest">
+            May 24 – 26, 2027 • NIT Silchar, India
+          </div>
+          
           
           {/* High Contrast Actions */}
           <div className="flex flex-col sm:flex-row justify-center gap-4">

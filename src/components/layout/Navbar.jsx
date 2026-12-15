@@ -22,7 +22,8 @@ export default function Navbar() {
       children: [
         { label: "Important Dates", path: "/authors/important-dates" }, 
         { label: "Call for Papers", path: "/authors/call-for-papers" }, 
-        { label: "Paper Submission", path: "/authors/paper-submission" }
+        { label: "Paper Submission", path: "/authors/paper-submission" },
+        { label: "Call for Special Sessions", path: "/authors/special-sessions" }
       ]
     },
     { label: "Registration", path: "/registration" },
@@ -64,24 +65,6 @@ export default function Navbar() {
           100% { transform: translateX(-50%); }
         }
         .animate-scroll {
-          animation: scroll 25s linear infinite;
-          display: flex;
-          width: max-content;
-        }
-        .animate-scroll:hover {
-          animation-play-state: paused;
-        }
-      `}</style>
-
-      {/* Moving Ticker Bar */}
-   {/* Seamless Marquee Animation Styles */}
-      <style>{`
-        @keyframes scroll {
-          0% { transform: translateX(0); }
-          100% { transform: translateX(-50%); }
-        }
-        .animate-scroll {
-          /* Increased from 25s to 60s to lower the speed significantly */
           animation: scroll 60s linear infinite;
           display: flex;
           width: max-content;
@@ -136,16 +119,15 @@ export default function Navbar() {
           {/* Center: Title */}
           <div className="w-full lg:w-2/4 flex flex-col items-center justify-center text-center">
             <h1 className="font-arial text-2xl sm:text-3xl md:text-3xl lg:text-5xl font-bold text-slate-900 tracking-tight mb-2">
-  IEEE SPeCS 2027
-</h1>
-
+              IEEE SPeCS 2027
+            </h1>
           </div>
 
           {/* Right Side: NITS & IEEE Logos (Hidden on small screens to save space) */}
           <div className="hidden lg:flex w-full lg:w-1/4 items-center justify-end gap-4">
-             <img src="/nitslogo.png" alt="NIT Silchar Logo" className="h-16 lg:h-20 w-auto object-contain" />
-             <img src="/Sponsor.png" alt="Sponsor logo" className="h-16 lg:h-28 w-auto object-contain" />
-             <img src="/sponsor2.jpeg" alt="Sponsor logo" className="h-16 lg:h-20 w-auto object-contain" />
+            <img src="/nitslogo.png" alt="NIT Silchar Logo" className="h-16 lg:h-20 w-auto object-contain" />
+            <img src="/Sponsor.png" alt="Sponsor logo" className="h-16 lg:h-28 w-auto object-contain" />
+            <img src="/sponsor2.jpeg" alt="Sponsor logo" className="h-16 lg:h-20 w-auto object-contain" />
           </div>
 
         </div>

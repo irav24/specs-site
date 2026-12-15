@@ -9,8 +9,13 @@ export default function Advisory() {
     { name: "Amitava Chatterjee", affiliation: "Jadavpur University", image: "/amitavac.jpg" },
         { name: "Anirban Mukherjee", affiliation: "IIT Kharagpur", image: "/anirban.jpeg" },
 
+
     { name: "Arindam Basu", affiliation: "City University of Hong Kong, Hong Kong", image: "/arindam.jpeg" },
         { name: "Asheesh Kumar Singh", affiliation: "MNNIT Allahabad, Prayagraj", image: "/ashishk.jpg" },
+                        { name: "Ashok Kumar Pradhan", affiliation: "IIT Kharagpur", image: "/ashok.jpeg" },
+                          { name: "Debapriya Das", affiliation: "IIT Kharagpur", image: "/debapriya.jpg" },
+
+
             { name: "Izaskun Garrido", affiliation: "Automatic Control Group, University of the Basque Country, Spain", image: "/izaskun.png" },
                 { name: "Karabi Biswas", affiliation: "IIT Kharagpur", image: "/karabi.jpeg" },
 
@@ -18,8 +23,14 @@ export default function Advisory() {
 
     { name: "Nidul Sinha", affiliation: "NIT Silchar", image: "/nidul.jpg" },
     { name: "Rajarshi Gupta", affiliation: "University of Calcutta", image: "/rajarshi.jpeg" },
+        { name: "Saibal Chatterjee", affiliation: " NIT Mizoram", image: "/saibal.jpeg" },
+
     { name: "Santu Rana", affiliation: "Deakin University, Australia", image: "/santu.jpeg" },
-    { name: "Sivaji Chakravorti", affiliation: "Jadavpur University", image: "/sivaji.png" }
+    { name: "Sivaji Chakravorti", affiliation: "Jadavpur University", image: "/sivaji.png" },
+        { name: "Sujit Kumar Biswas", affiliation: "STCET, Kolkata", image: "/sujit.png" },
+            { name: "Utpal Gangopadhyay", affiliation: "MSIT, Kolkata", image: "/utpal.webp" }
+
+
   ];
 
   return (
