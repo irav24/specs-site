@@ -1,4 +1,6 @@
 import React from 'react';
+import sponsorshipOpportunityImg from '../../assets/ss2.jpeg';
+import callForSponsorsImg from '../../assets/ss1.jpeg';
 
 export default function CallForSponsor() {
   return (
@@ -13,6 +15,28 @@ export default function CallForSponsor() {
           <p className="text-slate-600 text-lg font-medium max-w-2xl mx-auto leading-relaxed">
             Partner with IEEE SPeCS 2027 to showcase your brand to a global audience of researchers, engineers, and industry leaders.
           </p>
+        </div>
+
+        <div className="max-w-4xl mx-auto flex flex-col gap-12">
+          {/* 1. Sponsorship Opportunity */}
+          <div className="bg-white p-3 sm:p-5 rounded-2xl shadow-md border border-slate-200">
+            <img
+              src={sponsorshipOpportunityImg}
+              alt="IEEE SPeCS 2027 Sponsorship Opportunity"
+              className="w-full h-auto rounded-xl object-contain"
+              loading="lazy"
+            />
+          </div>
+
+          {/* 2. Call for Sponsors */}
+          <div className="bg-white p-3 sm:p-5 rounded-2xl shadow-md border border-slate-200">
+            <img
+              src={callForSponsorsImg}
+              alt="IEEE SPeCS 2027 Call for Sponsors"
+              className="w-full h-auto rounded-xl object-contain"
+              loading="lazy"
+            />
+          </div>
         </div>
 
       </div>
