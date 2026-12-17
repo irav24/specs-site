@@ -5,6 +5,7 @@ export default function OurSponsors() {
   // 1. Technical Co-Sponsors Array
   const technicalSponsors = [
     { name: "Signal Processing Society, Kolkata Subsection", logo: "/Sponsor.png" },
+    { name: "iei", logo: "/sponsor3.jpeg" },
     { name: "Silchar Subsection", logo: "/sponsor2.jpeg" },
     // ADD NEW TECHNICAL SPONSORS HERE:
     // { name: "Example Name", logo: "/example.png", tier: "Technical Co-Sponsor", sizeClass: "scale-110" },
@@ -15,7 +16,6 @@ export default function OurSponsors() {
     { 
       name: "Sponsor 1", 
       logo: "/Sponsor.png", 
-      
       // Using scale-150 to specifically make this logo much bigger
       sizeClass: "scale-150" 
     },
@@ -25,7 +25,7 @@ export default function OurSponsors() {
 
   // Reusable Card Component for clean code
   const SponsorCard = ({ sponsor }) => (
-    <div className="bg-slate-50 p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md hover:border-[#0057b2]/30 transition-all flex flex-col items-center justify-center min-h-[220px] group">
+    <div className="bg-slate-50 p-4 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md hover:border-[#0057b2]/30 transition-all flex flex-col items-center justify-center min-h-[220px] group">
       
       {/* Increased container height to h-32 to allow for larger logos */}
       <div className="h-32 w-full flex items-center justify-center mb-5">
@@ -69,7 +69,7 @@ export default function OurSponsors() {
               Technical Co-Sponsors
             </h2>
             {technicalSponsors.length > 0 ? (
-              <div className={`grid grid-cols-1 gap-6 ${technicalSponsors.length === 1 ? 'max-w-sm mx-auto' : 'sm:grid-cols-2'}`}>
+              <div className={`grid grid-cols-1 gap-4 ${technicalSponsors.length === 1 ? 'max-w-sm mx-auto' : 'sm:grid-cols-3'}`}>
                 {technicalSponsors.map((sponsor, idx) => (
                   <SponsorCard key={`tech-${idx}`} sponsor={sponsor} />
                 ))}

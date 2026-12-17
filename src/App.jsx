@@ -12,7 +12,7 @@ import Organising from './pages/committee/Organising';
 import Advisory from './pages/committee/Advisory';
 import Technical from './pages/committee/Technical';
 import OurSponsors from './pages/sponsors/oursponsors';
-import SponsorshipDetails from './pages/sponsors/SponsorshipDetails';
+import CallForSponsor from './pages/sponsors/callforsponsor';
 import Contact from "./pages/Contact";
 import Reach from "./pages/Reach";
 
@@ -61,7 +61,7 @@ export default function App() {
 
           {/* Sponsors Section Routes */}
           <Route path="sponsors/our-sponsors" element={<OurSponsors />} />
-          <Route path="sponsors/details" element={<SponsorshipDetails />} />
+          <Route path="sponsors/call" element={<CallForSponsor />} />
 
           <Route path="contact" element={<Contact />} />
           

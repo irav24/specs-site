@@ -23,11 +23,19 @@ export default function Advisory() {
 
     { name: "Nidul Sinha", affiliation: "NIT Silchar", image: "/nidul.jpg" },
     { name: "Rajarshi Gupta", affiliation: "University of Calcutta", image: "/rajarshi.jpeg" },
+        { name: "Ram Bilas Pachori", affiliation: "IIIT Kottayam", image: "/ramb.jpeg" },
+
         { name: "Saibal Chatterjee", affiliation: " NIT Mizoram", image: "/saibal.jpeg" },
 
     { name: "Santu Rana", affiliation: "Deakin University, Australia", image: "/santu.jpeg" },
+        { name: "Shubhajit Roy Chowdhury", affiliation: "IIT Mandi", image: "/shubhajit.jpeg" },
+
     { name: "Sivaji Chakravorti", affiliation: "Jadavpur University", image: "/sivaji.png" },
+        { name: "Sri Niwas Singh", affiliation: "ABV- IIITM, Gwalior", image: "/sri.jpg" },
+
         { name: "Sujit Kumar Biswas", affiliation: "STCET, Kolkata", image: "/sujit.png" },
+                { name: "Tridibesh Nag", affiliation: "NSEC, Kolkata", image: "/tridibesh.jpg" },
+
             { name: "Utpal Gangopadhyay", affiliation: "MSIT, Kolkata", image: "/utpal.webp" }
 
 

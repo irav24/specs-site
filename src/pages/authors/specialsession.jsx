@@ -14,10 +14,11 @@ import {
 
 // Update this filename to match your exact PDF name inside src/assets/
 import specialSessionFlyerPdf from '../../assets/specialsess.pdf';
+import proposalTemplate from '../../assets/template.docx';
 
 export default function SpecialSession() {
   const proposalContent = [
-    "Title of the Special Session.",
+    "Title of the Special Session with acronym.",
     "Brief description of the area of concern (~100 words), with special emphasis on why this is an interesting and significant topic.",
     "The name and contact information of 2 or more Special Session organizers who are willing to promote and organize a sufficient amount of quality submissions to the special session. Please also indicate the background of the organizers.",
     "A list of potential authors and their affiliations.",
@@ -26,12 +27,12 @@ export default function SpecialSession() {
 
   const restrictions = [
     "An individual cannot be (co-)author of more than two papers submitted to the same Special Session.",
-    "Papers from organizers cannot exceed 60% of the contents of the Special Session."
+    "Papers from organizers cannot exceed 40% of the contents of the Special Session."
   ];
 
   const importantDates = [
-    { label: "Special Session Proposals Due", date: "To be announced" },
-    { label: "Acceptance Notification", date: "Within 2 weeks" },
+    { label: "Special Session Proposals Due", date: "30th December 2026" },
+    { label: "Acceptance Notification", date: "10th January 2027" },
     { label: "Full Paper Submission Deadline", date: "15th January 2027" },
     { label: "Conference Dates", date: "May 24 – 26, 2027" }
   ];
@@ -60,14 +61,15 @@ export default function SpecialSession() {
               <Download className="w-4 h-4 text-[#7ed957]" />
               Call for Special Sessions (PDF)
             </a>
-            <button
-              type="button"
-              disabled
-              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-slate-200 text-slate-500 border-2 border-slate-300 text-sm font-bold uppercase tracking-wider rounded-lg cursor-not-allowed"
-            >
-              <FileText className="w-4 h-4" />
-              Special Sessions Proposal Template (Coming Soon)
-            </button>
+           <a
+  href={proposalTemplate}
+  download="SPeCS_2027_Special_Session_Proposal_Template.docx"
+  className="inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-white text-[#0057b2] border-2 border-[#0057b2] text-sm font-bold uppercase tracking-wider rounded-lg hover:bg-[#0057b2]/5 transition-colors shadow-sm"
+>
+  <FileText className="w-4 h-4" />
+  Special Sessions Proposal Template
+</a>
+
           </div>
         </div>
 
@@ -214,10 +216,15 @@ export default function SpecialSession() {
                   <Download className="w-4 h-4 text-[#7ed957] shrink-0" />
                   Download Call for Special Sessions
                 </a>
-                <span className="flex items-center gap-2.5 text-sm font-semibold text-slate-400 cursor-not-allowed select-none">
-                  <FileText className="w-4 h-4 text-slate-300 shrink-0" />
-                  Download Proposal Template (Coming Soon)
-                </span>
+                <a
+  href={proposalTemplate}
+  download="SPeCS_2027_Special_Session_Proposal_Template.docx"
+  className="flex items-center gap-2.5 text-sm font-semibold text-slate-700 hover:text-[#0057b2] transition-colors"
+>
+  <FileText className="w-4 h-4 text-[#7ed957] shrink-0" />
+  Download Proposal Template
+</a>
+
               </div>
             </div>
 

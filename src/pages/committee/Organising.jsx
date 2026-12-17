@@ -134,6 +134,18 @@ export default function Organising() {
       ] 
     },
     {
+      role: "Hospitality Members",
+      members: [
+        { name: "Kuldip Gupta",  image: "/kuldip.jpeg" },
+        { name: "Mohit Kumar",image: "/mohit.jpeg" },
+        { name: "Raushan Kumar",  image: "/raushan.jpeg" },
+        { name: "Salam Uddin Ahmed",  image: "/salam.jpeg" },
+        { name: "Subhrajeet Das",  image: "/subhrajit.jpeg" },
+
+      ] 
+    },
+    
+    {
       role: "Student Members",
       members: [
         { name: "Deeptangshu Das", image: "/deep.jpeg" },

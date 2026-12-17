@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import { NavLink, Link, useLocation } from 'react-router-dom';
-import { Menu, X } from 'lucide-react';
 
 export default function Navbar() {
   const [activeDropdown, setActiveDropdown] = useState(null);
@@ -38,10 +37,10 @@ export default function Navbar() {
       ]
     },
     {
-      label: "Sponsors", path: "/sponsors/details",
+      label: "Sponsors", path: "/sponsors/call",
       children: [
         { label: "Our Sponsors", path: "/sponsors/our-sponsors" }, 
-        { label: "Sponsorship Details", path: "/sponsors/details" }
+        { label: "Call For Sponsors", path: "/sponsors/call" }
       ]
     },
     {
@@ -127,7 +126,6 @@ export default function Navbar() {
           <div className="hidden lg:flex w-full lg:w-1/4 items-center justify-end gap-4">
             <img src="/nitslogo.png" alt="NIT Silchar Logo" className="h-16 lg:h-20 w-auto object-contain" />
             <img src="/Sponsor.png" alt="Sponsor logo" className="h-16 lg:h-28 w-auto object-contain" />
-            <img src="/sponsor2.jpeg" alt="Sponsor logo" className="h-16 lg:h-20 w-auto object-contain" />
           </div>
 
         </div>
